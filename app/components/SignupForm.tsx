@@ -202,6 +202,7 @@ export default function SignupForm() {
           Sign Up
         </button>
       </div>
+      {/* alll are done */}
     </div>
   );
 }
