@@ -1,0 +1,31 @@
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Libre+Bodoni:ital,wght@0,400..700;1,400..700&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap');
+
+@theme {
+    /** Define Screen Resolution */
+    --breakpoint-sm: 576px;
+    --breakpoint-md: 768px;
+    --breakpoint-lg: 992px;
+    --breakpoint-xl: 1200px;
+    --breakpoint-xxl: 1400px;
+
+    /** Define Custom Spacing */
+    --spacing-xs: 4px;
+    --spacing-sm: 8px;
+    --spacing-md: 16px;
+    --spacing-lg: 24px;
+    --spacing-xl: 32px;
+    --spacing-xxl: 40px;
+
+    /** Define Custom Colors */
+    --color-primary: #222E5E;
+    --color-secondary: #333333; /** subheadingcolor */
+    --color-accent: #F7F6F2;   /** backgroundcolorpge */
+    --color-alt: #E9D8C3; 
+    --color-alt1: #E3A6A1;
+
+
+    /** Define Custom Font Family */
+    --font-default: 'Libre Bodoni', 'serif';
+    --font-alt: 'Nunito Sans', 'sans-serif';
+}
